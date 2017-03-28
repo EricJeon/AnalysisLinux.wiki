@@ -42,9 +42,9 @@
 * exofs/
 
 ### with CONFIG_BLOCK
-* buffer.o 
-* bio.o 
-* block_dev.o 
+* **buffer.o**
+* **bio.o**
+* **block_dev.o** 
 * direct-io.o 
 * mpage.o 
 * ioprio.o
